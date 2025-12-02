@@ -1,0 +1,41 @@
+GNU LESSER GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (c) 2024 Python wrapper for TriplClust
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Lesser General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+For the full text of the GNU Lesser General Public License v3.0, see:
+https://www.gnu.org/licenses/lgpl-3.0.txt
+
+---
+
+WRAPPER LICENSE NOTICE:
+This Python wrapper (pytriplclust) is licensed under LGPL v3 or later.
+
+---
+
+INCLUDED SOFTWARE:
+This package includes the TriplClust algorithm implementation as a submodule,
+which is distributed under its own license. See triplclust/LICENSE for details.
+
+Original TriplClust Authors:
+- Christoph Dalitz
+- Jens Wilberg
+- Lukas Aymans
+
+The TriplClust algorithm is described in:
+C. Dalitz, J. Wilberg, L. Aymans: "TriplClust: An Algorithm for Curve 
+Detection in 3D Point Clouds." Image Processing Online 9, pp. 26-46 (2019)
+https://doi.org/10.5201/ipol.2019.234

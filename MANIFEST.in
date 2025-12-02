@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+include CMakeLists.txt
+recursive-include src *.cpp *.h
+recursive-include triplclust/src *.cpp *.h *.hpp
+recursive-include examples *.py

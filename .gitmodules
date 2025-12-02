@@ -1,0 +1,3 @@
+[submodule "triplclust"]
+	path = triplclust
+	url = https://github.com/ha-ves/triplclust
